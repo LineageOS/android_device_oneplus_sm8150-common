@@ -16,6 +16,24 @@
       "message": "Does it really work?\nI can only see:\n\nE android.hardware.biometrics.face-service.oneplus: License rejected: -13, 0",
       "revId": "76a11345d928121e1ffb3653227478d9d4694a1b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02c31911_071aacae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-11-08T12:09:20Z",
+      "side": 1,
+      "message": "works for me on 7 pro, just retried with fresh vendorimage.",
+      "parentUuid": "d68b847b_399a7e44",
+      "revId": "76a11345d928121e1ffb3653227478d9d4694a1b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [

@@ -205,9 +205,6 @@ PRODUCT_COPY_FILES += \
 # ION
 $(call soong_config_set_bool,libion,legacy_impl,true)
 
-# Kernel
-PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
-
 # Lineage Health
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
